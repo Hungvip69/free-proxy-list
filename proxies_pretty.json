@@ -409,6 +409,13 @@
     "protocol": "http",
     "host": "connect-proxy.thekilgore.com",
     "port": 8888,
+    "username": "free-2d6fa7db60edf4db976759d644fb7bd8.61",
+    "password": "Wl4wbHDLhUk3Av7rxsD7meOkLvTayg4k"
+  },
+  {
+    "protocol": "http",
+    "host": "connect-proxy.thekilgore.com",
+    "port": 8888,
     "username": "free-2d6fa7db60edf4db976759d644fb7bd8.62",
     "password": "Wl4wbHDLhUk3Av7rxsD7meOkLvTayg4k"
   },
@@ -1102,6 +1109,13 @@
     "protocol": "https",
     "host": "connect-proxy.thekilgore.com",
     "port": 8888,
+    "username": "free-2d6fa7db60edf4db976759d644fb7bd8.61",
+    "password": "Wl4wbHDLhUk3Av7rxsD7meOkLvTayg4k"
+  },
+  {
+    "protocol": "https",
+    "host": "connect-proxy.thekilgore.com",
+    "port": 8888,
     "username": "free-2d6fa7db60edf4db976759d644fb7bd8.62",
     "password": "Wl4wbHDLhUk3Av7rxsD7meOkLvTayg4k"
   },
@@ -1789,6 +1803,13 @@
     "host": "connect-proxy.thekilgore.com",
     "port": 1080,
     "username": "free-2d6fa7db60edf4db976759d644fb7bd8.60",
+    "password": "Wl4wbHDLhUk3Av7rxsD7meOkLvTayg4k"
+  },
+  {
+    "protocol": "socks5",
+    "host": "connect-proxy.thekilgore.com",
+    "port": 1080,
+    "username": "free-2d6fa7db60edf4db976759d644fb7bd8.61",
     "password": "Wl4wbHDLhUk3Av7rxsD7meOkLvTayg4k"
   },
   {
