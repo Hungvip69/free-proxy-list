@@ -6,6 +6,10 @@ The [KilgorePX public pool](https://proxy.thekilgore.com/free) publishes a list 
 [![Public pool status](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fproxy.thekilgore.com%2Fapi%2Fportal%2Ffree&query=%24.state&label=public%20pool&color=315bc5)](https://proxy.thekilgore.com/free)
 [![License: MIT](https://img.shields.io/badge/license-MIT-64748b)](LICENSE)
 
+## Get your own proxy allowance
+
+[Create a KilgorePX account](https://proxy.thekilgore.com/app?auth=register&utm_source=github_proxy_list&utm_medium=referral&utm_campaign=international_launch). One verified full Work.ink task adds **10 proxy connections, 1 GB of traffic, and 12 hours of access** to your account. Your dashboard shows your remaining traffic and time.
+
 ## Choose a download
 
 | Protocol | GitHub snapshot | Direct from KilgorePX |
