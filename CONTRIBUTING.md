@@ -1,8 +1,8 @@
-# Contributing
+# Working on the mirror
 
-The mirror reads the public KilgorePX feed and writes the files linked in the README. Edit `sync.py` to change the exports; the sync workflow regenerates them.
+`sync.py` builds the text and JSON files from the public feed. Make format changes there so the next refresh picks them up.
 
-## Run the checks
+## Test a change
 
 Use Python 3.12 or later.
 
@@ -13,14 +13,16 @@ python -m ruff format --check .
 python -m pytest
 ```
 
-The tests use sample responses and make no network requests. To try the public feed without changing the checked-in files, run:
+The tests run against sample responses. To check the live feed, write the results to the ignored `snapshot/` directory:
 
 ```bash
 python sync.py --output snapshot
 ```
 
-Maintainers can refresh `main` on demand from **Actions → Sync public proxy list → Run workflow**.
+## Refresh GitHub
 
-## Report a list issue
+Run `bash publish.sh` from a clean `main` checkout with write access to `origin`. The script pushes only when the export files differ. The scheduled publisher and the included GitHub workflow both use this command.
 
-Include the raw file URL, the time you downloaded it in UTC, and the state from the [live status endpoint](https://proxy.thekilgore.com/api/portal/free). Link to the relevant [sync run](https://github.com/Hungvip69/free-proxy-list/actions/workflows/sync.yml) if you have it. Leave connection strings and credentials out of issue bodies and logs.
+## Open a list issue
+
+Link to the file you downloaded and give the time in UTC. If you still have the [live pool state](https://proxy.thekilgore.com/api/portal/free), include it too. The URL is enough to identify the file; leave the connection strings out of the report.

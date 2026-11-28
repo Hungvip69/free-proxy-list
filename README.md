@@ -1,45 +1,40 @@
-# <img src="assets/logo.svg" alt="" width="36" align="top"> KilgorePX Free Proxy List
+# <img src="assets/logo.svg" alt="" width="36" align="top"> KilgorePX public proxies
 
-Free HTTP, HTTPS, and SOCKS5 proxies from the [KilgorePX public pool](https://proxy.thekilgore.com/free). Download the list without signing up or creating an API key.
+The [KilgorePX public pool](https://proxy.thekilgore.com/free) publishes a list anyone can download. The connection strings already include the shared login, so you can import them without making an account.
 
-[![Snapshot sync](https://github.com/Hungvip69/free-proxy-list/actions/workflows/sync.yml/badge.svg?branch=main)](https://github.com/Hungvip69/free-proxy-list/actions/workflows/sync.yml)
+[![Snapshot schedule: every 5 minutes](https://img.shields.io/badge/snapshot-every%205%20min-315bc5)](https://github.com/Hungvip69/free-proxy-list/commits/main/proxies/all.txt)
 [![Public pool status](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fproxy.thekilgore.com%2Fapi%2Fportal%2Ffree&query=%24.state&label=public%20pool&color=315bc5)](https://proxy.thekilgore.com/free)
 [![License: MIT](https://img.shields.io/badge/license-MIT-64748b)](LICENSE)
 
-## Get the list
+## Choose a download
 
-| GitHub raw file | Contents |
-| --- | --- |
-| [`proxies/all.txt`](https://raw.githubusercontent.com/Hungvip69/free-proxy-list/main/proxies/all.txt) | Every entry, with its protocol prefix |
-| [`proxies/http.txt`](https://raw.githubusercontent.com/Hungvip69/free-proxy-list/main/proxies/http.txt) | HTTP entries |
-| [`proxies/https.txt`](https://raw.githubusercontent.com/Hungvip69/free-proxy-list/main/proxies/https.txt) | HTTPS entries |
-| [`proxies/socks5.txt`](https://raw.githubusercontent.com/Hungvip69/free-proxy-list/main/proxies/socks5.txt) | SOCKS5 entries |
-| [`proxies.json`](https://raw.githubusercontent.com/Hungvip69/free-proxy-list/main/proxies.json) | Every entry as compact JSON |
-| [`proxies_pretty.json`](https://raw.githubusercontent.com/Hungvip69/free-proxy-list/main/proxies_pretty.json) | The same JSON, indented |
-| [`status.json`](https://raw.githubusercontent.com/Hungvip69/free-proxy-list/main/status.json) | Pool state, entry counts, and next rotation at the last snapshot |
+| Protocol | GitHub snapshot | Direct from KilgorePX |
+| --- | --- | --- |
+| HTTP | [`proxies/http.txt`](https://raw.githubusercontent.com/Hungvip69/free-proxy-list/main/proxies/http.txt) | [HTTP URLs](https://proxy.thekilgore.com/api/portal/free/proxies?format=http) |
+| HTTPS | [`proxies/https.txt`](https://raw.githubusercontent.com/Hungvip69/free-proxy-list/main/proxies/https.txt) | [HTTPS URLs](https://proxy.thekilgore.com/api/portal/free/proxies?format=url) |
+| SOCKS5 | [`proxies/socks5.txt`](https://raw.githubusercontent.com/Hungvip69/free-proxy-list/main/proxies/socks5.txt) | [SOCKS5 URLs](https://proxy.thekilgore.com/api/portal/free/proxies?format=socks5) |
 
-The individual text files use `username:password@host:port`, one entry per line. `all.txt` adds `http://`, `https://`, or `socks5://` so clients can tell the formats apart.
+Each GitHub protocol file has one `username:password@host:port` entry per line. Use [`proxies/all.txt`](https://raw.githubusercontent.com/Hungvip69/free-proxy-list/main/proxies/all.txt) if your client accepts a mixed list. It includes the protocol on each line, as do the direct downloads.
 
-### Live downloads
+For integrations, GitHub also has [`proxies.json`](https://raw.githubusercontent.com/Hungvip69/free-proxy-list/main/proxies.json) and an [indented copy](https://raw.githubusercontent.com/Hungvip69/free-proxy-list/main/proxies_pretty.json). The [live JSON download](https://proxy.thekilgore.com/api/portal/free/proxies?format=json) contains the pool's default protocol only.
 
-GitHub Actions is scheduled every **5 minutes** and commits only when the snapshot changes. GitHub can delay scheduled runs and cache raw files. For the current list, download straight from KilgorePX:
-
-[HTTPS](https://proxy.thekilgore.com/api/portal/free/proxies?format=url) · [HTTP](https://proxy.thekilgore.com/api/portal/free/proxies?format=http) · [SOCKS5](https://proxy.thekilgore.com/api/portal/free/proxies?format=socks5) · [JSON (default protocol)](https://proxy.thekilgore.com/api/portal/free/proxies?format=json) · [Live status](https://proxy.thekilgore.com/api/portal/free)
+### Try a connection
 
 ```bash
-# Save the GitHub SOCKS5 snapshot.
-curl -fsSL https://raw.githubusercontent.com/Hungvip69/free-proxy-list/main/proxies/socks5.txt \
-  -o socks5.txt
-
-# Use the first entry from the live HTTPS proxy list.
 curl -fsSL 'https://proxy.thekilgore.com/api/portal/free/proxies?format=url' \
-  -o https-proxies.txt &&
-  curl --max-time 20 --proxy "$(head -n 1 https-proxies.txt)" https://example.com/
+  -o kilgorepx-https.txt &&
+  curl --max-time 20 --proxy "$(head -n 1 kilgorepx-https.txt)" https://example.com/
 ```
 
-## JSON format
+## When a list expires
 
-Both list files are arrays. A connection can appear once per supported protocol, so the total number of rows can exceed the number of connections. Entries are ordered by protocol and address.
+The pool normally changes at midnight UTC. Each release has up to 100 connections and 10 GB of traffic shared by everyone. When the traffic runs out or the pool rotates, download a fresh list once [the live status](https://proxy.thekilgore.com/api/portal/free) is `ready`.
+
+The mirror checks every **five minutes** and makes a commit when the list or its status changes. It uses the connections KilgorePX has already checked and orders them by address within each protocol. If the pool reports downtime or exhaustion, the next snapshot has no entries. A failed fetch leaves the last complete snapshot in place. Use the direct links if your client needs to skip the GitHub cache.
+
+## Fields used by scripts
+
+The two GitHub JSON lists contain the same array. One connection can have a row for each protocol, so count connections separately from rows.
 
 ```json
 {
@@ -51,16 +46,10 @@ Both list files are arrays. A connection can appear once per supported protocol,
 }
 ```
 
-`status.json` gives the source page, `state`, `next_rotation` in UTC, and `counts` for `http`, `https`, `socks5`, and `total`. `ready` means the public pool supplied a list when the mirror checked. The other states are `checking`, `empty`, `exhausted`, `disabled`, and `unavailable`.
+Read [`status.json`](https://raw.githubusercontent.com/Hungvip69/free-proxy-list/main/status.json) for the published `connections`, row `counts` per protocol, and `next_rotation` in UTC. Its `state` describes the snapshot: `ready`, `checking`, `empty`, `exhausted`, `disabled`, or `unavailable`.
 
-## Availability
+## Project notes
 
-The public pool has up to 100 connections and 10 GB of shared traffic per release. Access normally rotates at midnight UTC. Old credentials stop working at rotation, and the pool can run out of traffic before then.
+See [CONTRIBUTING.md](CONTRIBUTING.md) to report an outdated file or work on the publisher. The code and documentation are under the [MIT License](LICENSE). The [pool page](https://proxy.thekilgore.com/free) describes how proxy access works.
 
-KilgorePX checks connections before publishing them. The mirror copies that list without ranking it or sending traffic through the proxies. When KilgorePX reports that the pool isn't ready, the next sync publishes empty lists. If the feed can't be reached or returns inconsistent lists, the workflow keeps the last complete snapshot and tries again on the next run. Check the live status if a saved list stops working.
-
-## Contributing and license
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for local checks and how to report a bad snapshot. The mirror code and documentation use the [MIT License](LICENSE). Proxy access follows the rules on the [public pool page](https://proxy.thekilgore.com/free).
-
-The file layout was inspired by [monosans/proxy-list](https://github.com/monosans/proxy-list).
+The per-protocol file layout follows [monosans/proxy-list](https://github.com/monosans/proxy-list).

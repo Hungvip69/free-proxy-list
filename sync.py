@@ -166,6 +166,7 @@ def sync(output: Path) -> dict:
         "source": f"https://{HOST}/free",
         "state": pool.state,
         "next_rotation": pool.next_rotation,
+        "connections": counts["http"],
         "counts": counts,
     }
     files = {

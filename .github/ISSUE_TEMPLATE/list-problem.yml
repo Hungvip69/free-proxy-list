@@ -1,18 +1,18 @@
-name: Report a list problem
-description: Report a missing, stale, or malformed KilgorePX snapshot.
-title: 'List: '
+name: Proxy download problem
+description: Use this if a download is missing, out of date, or formatted incorrectly.
+title: 'Download: '
 body:
   - type: input
     id: file
     attributes:
-      label: File URL
-      description: Paste the GitHub raw URL or live download URL.
+      label: Download link
+      description: Which GitHub file or KilgorePX download did you use?
     validations:
       required: true
   - type: textarea
     id: problem
     attributes:
-      label: What happened?
-      description: Include the download time in UTC and the live pool state if you have it. Leave out connection strings and credentials.
+      label: What was wrong with the download?
+      description: Add the time in UTC and the live pool state if you have it. Share the link without pasting connection strings.
     validations:
       required: true

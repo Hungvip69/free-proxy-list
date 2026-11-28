@@ -24,16 +24,8 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.12'
-      - name: Fetch and validate the public list
-        run: python sync.py
-      - name: Publish changed files
+      - name: Refresh the snapshot
         run: |
-          git add -- proxies/ proxies.json proxies_pretty.json status.json
-          if git diff --cached --quiet; then
-            echo 'Snapshot is already current.'
-            exit 0
-          fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'chore: refresh public proxy list'
-          git push origin HEAD:refs/heads/main
+          bash publish.sh

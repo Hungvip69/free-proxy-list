@@ -43,6 +43,7 @@ def feed(monkeypatch):
 def test_exports_all_formats_and_stays_identical_on_repeat(feed, tmp_path):
     status = sync.sync(tmp_path)
     assert status["counts"] == {"http": 1, "https": 1, "socks5": 1, "total": 3}
+    assert status["connections"] == 1
     assert status["state"] == "ready"
     assert status["next_rotation"] == "2027-01-15T08:00:00Z"
     assert json.loads((tmp_path / "status.json").read_text()) == status
@@ -79,6 +80,7 @@ def test_exhausted_pool_removes_previous_snapshot(feed, tmp_path):
     status = sync.sync(tmp_path)
     assert status["state"] == "exhausted"
     assert status["counts"]["total"] == 0
+    assert status["connections"] == 0
     assert all(not path.read_bytes() for path in (tmp_path / "proxies").glob("*.txt"))
     assert json.loads((tmp_path / "proxies.json").read_text()) == []
 
