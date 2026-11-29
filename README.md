@@ -10,6 +10,8 @@ The [KilgorePX public pool](https://proxy.thekilgore.com/free) publishes a list 
 
 [Create a KilgorePX account](https://proxy.thekilgore.com/app?auth=register&utm_source=github_proxy_list&utm_medium=referral&utm_campaign=international_launch). One verified full Work.ink task adds **10 proxy connections, 1 GB of traffic, and 12 hours of access** to your account. Your dashboard shows your remaining traffic and time.
 
+Already have an account? [Sign in to check your remaining access](https://proxy.thekilgore.com/app?auth=login&utm_source=github_proxy_list&utm_medium=referral&utm_campaign=international_launch&utm_content=returning_sign_in).
+
 ## Choose a download
 
 | Protocol | GitHub snapshot | Direct from KilgorePX |
