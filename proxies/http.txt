@@ -32,7 +32,6 @@ free-85718b3d5ee04fc1ea89c99a9a64f6a7.36:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connec
 free-85718b3d5ee04fc1ea89c99a9a64f6a7.37:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:8888
 free-85718b3d5ee04fc1ea89c99a9a64f6a7.38:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:8888
 free-85718b3d5ee04fc1ea89c99a9a64f6a7.39:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:8888
-free-85718b3d5ee04fc1ea89c99a9a64f6a7.4:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:8888
 free-85718b3d5ee04fc1ea89c99a9a64f6a7.40:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:8888
 free-85718b3d5ee04fc1ea89c99a9a64f6a7.41:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:8888
 free-85718b3d5ee04fc1ea89c99a9a64f6a7.42:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:8888
