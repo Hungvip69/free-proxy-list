@@ -63,6 +63,7 @@ http://free-85718b3d5ee04fc1ea89c99a9a64f6a7.64:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl
 http://free-85718b3d5ee04fc1ea89c99a9a64f6a7.65:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:8888
 http://free-85718b3d5ee04fc1ea89c99a9a64f6a7.66:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:8888
 http://free-85718b3d5ee04fc1ea89c99a9a64f6a7.67:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:8888
+http://free-85718b3d5ee04fc1ea89c99a9a64f6a7.68:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:8888
 http://free-85718b3d5ee04fc1ea89c99a9a64f6a7.69:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:8888
 http://free-85718b3d5ee04fc1ea89c99a9a64f6a7.7:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:8888
 http://free-85718b3d5ee04fc1ea89c99a9a64f6a7.70:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:8888
@@ -162,6 +163,7 @@ https://free-85718b3d5ee04fc1ea89c99a9a64f6a7.64:-p2o1O7fDuNwUQ388cTjXAcx54vAlyn
 https://free-85718b3d5ee04fc1ea89c99a9a64f6a7.65:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:8888
 https://free-85718b3d5ee04fc1ea89c99a9a64f6a7.66:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:8888
 https://free-85718b3d5ee04fc1ea89c99a9a64f6a7.67:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:8888
+https://free-85718b3d5ee04fc1ea89c99a9a64f6a7.68:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:8888
 https://free-85718b3d5ee04fc1ea89c99a9a64f6a7.69:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:8888
 https://free-85718b3d5ee04fc1ea89c99a9a64f6a7.7:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:8888
 https://free-85718b3d5ee04fc1ea89c99a9a64f6a7.70:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:8888
@@ -261,6 +263,7 @@ socks5://free-85718b3d5ee04fc1ea89c99a9a64f6a7.64:-p2o1O7fDuNwUQ388cTjXAcx54vAly
 socks5://free-85718b3d5ee04fc1ea89c99a9a64f6a7.65:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:1080
 socks5://free-85718b3d5ee04fc1ea89c99a9a64f6a7.66:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:1080
 socks5://free-85718b3d5ee04fc1ea89c99a9a64f6a7.67:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:1080
+socks5://free-85718b3d5ee04fc1ea89c99a9a64f6a7.68:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:1080
 socks5://free-85718b3d5ee04fc1ea89c99a9a64f6a7.69:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:1080
 socks5://free-85718b3d5ee04fc1ea89c99a9a64f6a7.7:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:1080
 socks5://free-85718b3d5ee04fc1ea89c99a9a64f6a7.70:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:1080
