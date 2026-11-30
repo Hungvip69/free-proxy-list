@@ -80,6 +80,7 @@ free-85718b3d5ee04fc1ea89c99a9a64f6a7.8:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect
 free-85718b3d5ee04fc1ea89c99a9a64f6a7.80:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:1080
 free-85718b3d5ee04fc1ea89c99a9a64f6a7.81:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:1080
 free-85718b3d5ee04fc1ea89c99a9a64f6a7.82:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:1080
+free-85718b3d5ee04fc1ea89c99a9a64f6a7.83:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:1080
 free-85718b3d5ee04fc1ea89c99a9a64f6a7.84:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:1080
 free-85718b3d5ee04fc1ea89c99a9a64f6a7.85:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:1080
 free-85718b3d5ee04fc1ea89c99a9a64f6a7.86:-p2o1O7fDuNwUQ388cTjXAcx54vAlynl@connect-proxy.thekilgore.com:1080
