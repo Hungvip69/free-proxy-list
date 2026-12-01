@@ -8,6 +8,7 @@ free-2892cf11ef7db5a5c8504786ef0796d8.14:zyJJeAt5g2AfXIkjQUdmsfPVngi8HCie@connec
 free-2892cf11ef7db5a5c8504786ef0796d8.15:zyJJeAt5g2AfXIkjQUdmsfPVngi8HCie@connect-proxy.thekilgore.com:1080
 free-2892cf11ef7db5a5c8504786ef0796d8.16:zyJJeAt5g2AfXIkjQUdmsfPVngi8HCie@connect-proxy.thekilgore.com:1080
 free-2892cf11ef7db5a5c8504786ef0796d8.17:zyJJeAt5g2AfXIkjQUdmsfPVngi8HCie@connect-proxy.thekilgore.com:1080
+free-2892cf11ef7db5a5c8504786ef0796d8.18:zyJJeAt5g2AfXIkjQUdmsfPVngi8HCie@connect-proxy.thekilgore.com:1080
 free-2892cf11ef7db5a5c8504786ef0796d8.19:zyJJeAt5g2AfXIkjQUdmsfPVngi8HCie@connect-proxy.thekilgore.com:1080
 free-2892cf11ef7db5a5c8504786ef0796d8.2:zyJJeAt5g2AfXIkjQUdmsfPVngi8HCie@connect-proxy.thekilgore.com:1080
 free-2892cf11ef7db5a5c8504786ef0796d8.20:zyJJeAt5g2AfXIkjQUdmsfPVngi8HCie@connect-proxy.thekilgore.com:1080
