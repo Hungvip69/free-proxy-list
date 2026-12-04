@@ -30,7 +30,6 @@ free-36dff927d5ae996369478f4130078286.34:QIMFGne1yWa6g6dCSamlw055i8PqIjVQ@connec
 free-36dff927d5ae996369478f4130078286.35:QIMFGne1yWa6g6dCSamlw055i8PqIjVQ@connect-proxy.thekilgore.com:8888
 free-36dff927d5ae996369478f4130078286.36:QIMFGne1yWa6g6dCSamlw055i8PqIjVQ@connect-proxy.thekilgore.com:8888
 free-36dff927d5ae996369478f4130078286.37:QIMFGne1yWa6g6dCSamlw055i8PqIjVQ@connect-proxy.thekilgore.com:8888
-free-36dff927d5ae996369478f4130078286.38:QIMFGne1yWa6g6dCSamlw055i8PqIjVQ@connect-proxy.thekilgore.com:8888
 free-36dff927d5ae996369478f4130078286.39:QIMFGne1yWa6g6dCSamlw055i8PqIjVQ@connect-proxy.thekilgore.com:8888
 free-36dff927d5ae996369478f4130078286.4:QIMFGne1yWa6g6dCSamlw055i8PqIjVQ@connect-proxy.thekilgore.com:8888
 free-36dff927d5ae996369478f4130078286.40:QIMFGne1yWa6g6dCSamlw055i8PqIjVQ@connect-proxy.thekilgore.com:8888
