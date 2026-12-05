@@ -2,11 +2,11 @@
   "source": "https://proxy.thekilgore.com/free",
   "state": "ready",
   "next_rotation": "2026-12-06T00:00:00Z",
-  "connections": 90,
+  "connections": 96,
   "counts": {
-    "http": 90,
-    "https": 90,
-    "socks5": 90,
-    "total": 270
+    "http": 96,
+    "https": 96,
+    "socks5": 96,
+    "total": 288
   }
 }
