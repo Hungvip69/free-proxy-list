@@ -13,6 +13,8 @@ free-08ff648275119deb50c4da9cb69fc41a.19:GPKMjcjmpbaFY9TkpWdDo8211X9aLAMx@connec
 free-08ff648275119deb50c4da9cb69fc41a.2:GPKMjcjmpbaFY9TkpWdDo8211X9aLAMx@connect-proxy.thekilgore.com:1080
 free-08ff648275119deb50c4da9cb69fc41a.20:GPKMjcjmpbaFY9TkpWdDo8211X9aLAMx@connect-proxy.thekilgore.com:1080
 free-08ff648275119deb50c4da9cb69fc41a.21:GPKMjcjmpbaFY9TkpWdDo8211X9aLAMx@connect-proxy.thekilgore.com:1080
+free-08ff648275119deb50c4da9cb69fc41a.22:GPKMjcjmpbaFY9TkpWdDo8211X9aLAMx@connect-proxy.thekilgore.com:1080
+free-08ff648275119deb50c4da9cb69fc41a.23:GPKMjcjmpbaFY9TkpWdDo8211X9aLAMx@connect-proxy.thekilgore.com:1080
 free-08ff648275119deb50c4da9cb69fc41a.24:GPKMjcjmpbaFY9TkpWdDo8211X9aLAMx@connect-proxy.thekilgore.com:1080
 free-08ff648275119deb50c4da9cb69fc41a.25:GPKMjcjmpbaFY9TkpWdDo8211X9aLAMx@connect-proxy.thekilgore.com:1080
 free-08ff648275119deb50c4da9cb69fc41a.26:GPKMjcjmpbaFY9TkpWdDo8211X9aLAMx@connect-proxy.thekilgore.com:1080
@@ -57,6 +59,7 @@ free-08ff648275119deb50c4da9cb69fc41a.60:GPKMjcjmpbaFY9TkpWdDo8211X9aLAMx@connec
 free-08ff648275119deb50c4da9cb69fc41a.61:GPKMjcjmpbaFY9TkpWdDo8211X9aLAMx@connect-proxy.thekilgore.com:1080
 free-08ff648275119deb50c4da9cb69fc41a.62:GPKMjcjmpbaFY9TkpWdDo8211X9aLAMx@connect-proxy.thekilgore.com:1080
 free-08ff648275119deb50c4da9cb69fc41a.63:GPKMjcjmpbaFY9TkpWdDo8211X9aLAMx@connect-proxy.thekilgore.com:1080
+free-08ff648275119deb50c4da9cb69fc41a.64:GPKMjcjmpbaFY9TkpWdDo8211X9aLAMx@connect-proxy.thekilgore.com:1080
 free-08ff648275119deb50c4da9cb69fc41a.65:GPKMjcjmpbaFY9TkpWdDo8211X9aLAMx@connect-proxy.thekilgore.com:1080
 free-08ff648275119deb50c4da9cb69fc41a.66:GPKMjcjmpbaFY9TkpWdDo8211X9aLAMx@connect-proxy.thekilgore.com:1080
 free-08ff648275119deb50c4da9cb69fc41a.67:GPKMjcjmpbaFY9TkpWdDo8211X9aLAMx@connect-proxy.thekilgore.com:1080
