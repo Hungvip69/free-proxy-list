@@ -1,7 +1,7 @@
 {
   "source": "https://proxy.thekilgore.com/free",
-  "state": "unavailable",
-  "next_rotation": "2026-12-14T00:00:00Z",
+  "state": "empty",
+  "next_rotation": "2026-12-28T00:00:00Z",
   "connections": 0,
   "counts": {
     "http": 0,
